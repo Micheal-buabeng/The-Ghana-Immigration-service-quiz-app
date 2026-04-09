@@ -1,0 +1,439 @@
+/* ============================================================
+   THE GHANA IMMIGRATION ACADEMY — quiz-media-query.CSS
+   For: quiz page (quiz.css base)
+
+   Breakpoints
+   ├── ≤ 1280px  Large laptop
+   ├── ≤ 1024px  Laptop
+   ├── ≤  768px  Tablet
+   ├── ≤  480px  Phone
+   ├── ≤  360px  Small phone
+   └── ≤  280px  Tiny phone
+   ============================================================ */
+
+
+/* ============================================================
+   BASE FIXES — applied at every size
+   ============================================================ */
+
+body {
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+}
+
+/* Header logo always centered */
+header {
+  position: relative;
+}
+
+/* Quiz area always centered and fluid */
+.quiz-area {
+  box-sizing: border-box;
+  width: 90%;
+  max-width: 700px;
+  height: auto;
+  margin: 20px auto;
+}
+
+/* Question box always fluid */
+.questions {
+  width: 100%;
+  box-sizing: border-box;
+  height: auto;
+  min-height: 80px;
+}
+
+/* Option buttons always fluid */
+.btn button {
+  width: 100%;
+  box-sizing: border-box;
+  height: auto;
+  min-height: 70px;
+  padding: 14px 16px;
+  text-align: left;
+  line-height: 1.4;
+}
+
+/* Control row */
+.control {
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+  margin-top: 14px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+#next,
+#prev {
+  width: auto;
+  min-width: 110px;
+  padding: 10px 24px;
+  font-size: 1rem;
+  height: auto;
+}
+
+
+/* ============================================================
+   LARGE LAPTOP  (≤ 1280px)
+   ============================================================ */
+@media (max-width: 1280px) {
+
+  header {
+    padding: 10px 24px;
+  }
+
+  .image {
+    width: 130px;
+    height: 130px;
+  }
+
+  .head {
+    font-size: 2.2rem;
+    text-indent: 0;
+    margin-top: 4%;
+  }
+
+  .topic {
+    font-size: 1.3rem;
+    text-indent: 0;
+  }
+
+  p {
+    font-size: 1.1rem;
+    text-indent: 0;
+  }
+
+  .quiz-area {
+    width: 85%;
+    padding: 40px;
+  }
+
+  .questions {
+    font-size: 1.4rem;
+    padding: 18px;
+  }
+
+  .btn button {
+    font-size: 1.4rem;
+    min-height: 76px;
+  }
+
+  #next,
+  #prev {
+    font-size: 1rem;
+    min-width: 110px;
+    padding: 10px 22px;
+  }
+}
+
+
+/* ============================================================
+   LAPTOP  (≤ 1024px)
+   ============================================================ */
+@media (max-width: 1024px) {
+
+  header {
+    padding: 8px 18px;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .image {
+    width: 100px;
+    height: 100px;
+  }
+
+  .head {
+    font-size: 1.8rem;
+  }
+
+  .topic {
+    font-size: 1.1rem;
+  }
+
+  p {
+    font-size: 0.95rem;
+  }
+
+  .quiz-area {
+    width: 88%;
+    padding: 30px 24px;
+  }
+
+  .questions {
+    font-size: 1.25rem;
+    padding: 16px;
+  }
+
+  .btn button {
+    font-size: 1.2rem;
+    min-height: 68px;
+  }
+
+  #next,
+  #prev {
+    min-width: 96px;
+    padding: 9px 18px;
+  }
+}
+
+
+/* ============================================================
+   TABLET  (≤ 768px)
+   ============================================================ */
+@media (max-width: 768px) {
+
+  body {
+    height: auto;
+    min-height: 100vh;
+    overflow-y: auto;
+  }
+
+  header {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 14px 14px 6px;
+    gap: 4px;
+  }
+
+  .image {
+    width: 80px;
+    height: 80px;
+    padding: 8px;
+  }
+
+  .head {
+    font-size: 1.5rem;
+    margin-top: 6px;
+    text-align: center;
+    text-indent: 0;
+  }
+
+  .topic {
+    font-size: 1rem;
+    text-align: center;
+    text-indent: 0;
+    justify-content: center;
+  }
+
+  p {
+    font-size: 0.9rem;
+    text-align: center;
+    text-indent: 0;
+  }
+
+  .quiz-area {
+    width: 94%;
+    padding: 22px 16px;
+    border-radius: 14px;
+    margin-top: 14px;
+  }
+
+  .questions {
+    font-size: 1.1rem;
+    padding: 14px;
+    border-radius: 8px;
+  }
+
+  .btn button {
+    font-size: 1.05rem;
+    min-height: 60px;
+    padding: 12px 12px;
+    border-radius: 8px;
+    margin-top: 12px;
+  }
+
+  .control {
+    gap: 12px;
+    margin-top: 12px;
+  }
+
+  #next,
+  #prev {
+    min-width: 90px;
+    padding: 9px 18px;
+    font-size: 0.95rem;
+  }
+}
+
+
+/* ============================================================
+   PHONE  (≤ 480px)
+   ============================================================ */
+@media (max-width: 480px) {
+
+  header {
+    padding: 10px 10px 4px;
+  }
+
+  .image {
+    width: 64px;
+    height: 64px;
+    padding: 6px;
+  }
+
+  .head {
+    font-size: 1.2rem;
+  }
+
+  .topic {
+    font-size: 0.88rem;
+  }
+
+  p {
+    font-size: 0.8rem;
+  }
+
+  .quiz-area {
+    width: 97%;
+    padding: 16px 12px;
+    border-radius: 10px;
+  }
+
+  .questions {
+    font-size: 0.98rem;
+    padding: 12px;
+    min-height: 70px;
+  }
+
+  .btn button {
+    font-size: 0.92rem;
+    min-height: 54px;
+    padding: 10px 10px;
+    border-radius: 6px;
+    margin-top: 10px;
+  }
+
+  .control {
+    gap: 10px;
+  }
+
+  #next,
+  #prev {
+    min-width: 80px;
+    padding: 8px 14px;
+    font-size: 0.88rem;
+  }
+}
+
+
+/* ============================================================
+   SMALL PHONE  (≤ 360px)
+   ============================================================ */
+@media (max-width: 360px) {
+
+  .image {
+    width: 52px;
+    height: 52px;
+    padding: 4px;
+  }
+
+  .head {
+    font-size: 1rem;
+    line-height: 1.2;
+  }
+
+  .topic {
+    font-size: 0.78rem;
+  }
+
+  p {
+    font-size: 0.72rem;
+  }
+
+  .quiz-area {
+    width: 98%;
+    padding: 12px 8px;
+    border-radius: 8px;
+  }
+
+  .questions {
+    font-size: 0.88rem;
+    padding: 10px;
+  }
+
+  .btn button {
+    font-size: 0.82rem;
+    min-height: 48px;
+    padding: 8px 8px;
+    margin-top: 8px;
+  }
+
+  .control {
+    gap: 8px;
+  }
+
+  #next,
+  #prev {
+    min-width: 70px;
+    padding: 7px 12px;
+    font-size: 0.78rem;
+  }
+}
+
+
+/* ============================================================
+   TINY PHONE  (≤ 280px)
+   ============================================================ */
+@media (max-width: 280px) {
+
+  header {
+    padding: 6px 6px 2px;
+  }
+
+  .image {
+    width: 42px;
+    height: 42px;
+    padding: 2px;
+  }
+
+  .head {
+    font-size: 0.85rem;
+  }
+
+  .topic {
+    font-size: 0.66rem;
+  }
+
+  p {
+    font-size: 0.62rem;
+  }
+
+  .quiz-area {
+    width: 99%;
+    padding: 8px 6px;
+    border-radius: 6px;
+    margin-top: 8px;
+  }
+
+  .questions {
+    font-size: 0.76rem;
+    padding: 8px;
+    min-height: 56px;
+  }
+
+  .btn button {
+    font-size: 0.72rem;
+    min-height: 42px;
+    padding: 6px 6px;
+    margin-top: 6px;
+    border-radius: 4px;
+  }
+
+  .control {
+    gap: 6px;
+    margin-top: 8px;
+  }
+
+  #next,
+  #prev {
+    min-width: 58px;
+    padding: 6px 8px;
+    font-size: 0.68rem;
+  }
+}
